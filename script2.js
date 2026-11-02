@@ -19,13 +19,7 @@ elev.alder = 18;
 
 document.getElementById("eleven").innerHTML = "Navn: " + elev.navn + "<br>" + "Alder: " + elev.alder + "<br>" + "Klasse: " + elev.klasse;
 
-const elevEndret ={
-  navn: "Anna",
-  alder: 17,
-  klasse: "2ITKA"
-}
+delete bil.Årsmodell;
 
-delete elev.alder;
-
-document.getElementById("elevenUtenAlder").innerHTML = "Navn: " + elev.navn + "<br>" + "Klasse: " + elev.klasse;
+document.getElementById("bilenUtenÅrsmodell").innerHTML = "Merke: " + bil.merke + "<br>" + "Modell: " + bil.modell + "<br>" + "Årsmodell: " + bil.Årsmodell + "<br>" + "Farge: " + bil.farge;
 
