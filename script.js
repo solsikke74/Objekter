@@ -10,7 +10,13 @@ document.getElementById("eleven").innerHTML = "Navn: " + elev.navn + "<br>" + "A
 const bil={
   merke: "Ford",
   modell: "Kuga Titanium X",
-  Årsmodell: "2018"
+  Årsmodell: 2018
 }
 
 document.getElementById("bilen").innerHTML = "Merke: " + bil.merke + "<br>" + "Modell: " + bil.modell + "<br>" + "Årsmodell: " + bil.Årsmodell;
+
+const frukt = 
+
+["Eple", "Pære", "Banan"]; 
+
+document.getElementById("utskrift").innerHTML = frukt(0); 
